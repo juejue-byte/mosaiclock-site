@@ -5,41 +5,192 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Support &amp; FAQ — MosaicLock</title>
   <style>
-    :root { --bone:#F6F3EC; --ink:#161513; --muted:#5E5A53; --border:#E2DCD1; --cobalt:#2856A8; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { background:var(--bone); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif; line-height:1.65; }
-    main { max-width:740px; margin:0 auto; padding:56px 24px; }
-    h1 { font-family:"Iowan Old Style",Georgia,serif; font-size:34px; margin-bottom:18px; }
-    .faq { background:#fff; border:1px solid var(--border); border-radius:16px; padding:20px; margin-bottom:16px; }
-    .faq h2 { font-family:"Iowan Old Style",Georgia,serif; font-size:19px; margin-bottom:8px; }
-    p { color:var(--muted); font-size:15px; }
-    a { color:var(--cobalt); text-decoration:none; font-weight:600; }
+    :root {
+      --canvas: #FAF9F6;
+      --surface: #FFFFFF;
+      --ink: #1C1B19;
+      --muted: #6E6A63;
+      --hairline: #EAE6DD;
+      --cobalt: #2453A6;
+      --emerald: #1E8E5A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    .eyebrow {
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--cobalt);
+    }
+    h1 {
+      font-family: "Iowan Old Style", Georgia, serif;
+      font-size: 34px;
+      margin: 10px 0 22px;
+      letter-spacing: -0.02em;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    }
+    h2 {
+      font-family: "Iowan Old Style", Georgia, serif;
+      font-size: 19px;
+      margin-bottom: 6px;
+    }
+    p { font-size: 15px; color: var(--muted); margin-bottom: 8px; }
+    p:last-child { margin-bottom: 0; }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 14px 0 6px;
+    }
+    input, select, textarea {
+      width: 100%;
+      font: inherit;
+      font-size: 15px;
+      color: var(--ink);
+      background: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid rgba(36, 83, 166, 0.25);
+      border-color: var(--cobalt);
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    button {
+      margin-top: 16px;
+      background: var(--cobalt);
+      color: #FFFFFF;
+      border: 0;
+      border-radius: 12px;
+      padding: 12px 18px;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.6; cursor: wait; }
+    button:hover:not(:disabled) { opacity: 0.92; }
+    .status { font-size: 14px; font-weight: 500; margin-top: 12px; display: none; }
+    .status.ok { color: var(--emerald); display: block; }
+    .status.err { color: #B42318; display: block; }
+    .note { font-size: 13px; color: var(--muted); margin-top: 10px; }
+    a { color: var(--cobalt); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <main>
-    <p style="margin-bottom:18px;"><a href="index.html">← Back to MosaicLock</a></p>
-    <h1>MosaicLock Support</h1>
+  <main class="wrap">
+    <div class="eyebrow">MOSAICLOCK SUPPORT</div>
+    <h1>Support &amp; FAQ</h1>
 
-    <div class="faq">
+    <section class="card">
       <h2>How do I unlock a shielded app?</h2>
-      <p>Tap <strong>Open MosaicLock</strong> on the Screen Time shield screen (then tap the notification banner or switch to MosaicLock), aim your camera at any real-world object matching your canvas until the reticle ring glows emerald green, and tap the shutter. Every matching pixel fills in at once and your app unlocks immediately for 15 minutes.</p>
-    </div>
+      <p>Tap <strong>Hunt a Color to Unlock</strong> on the Screen Time shield screen (then tap the notification banner or switch to MosaicLock), aim your camera at any real-world object matching your canvas until the reticle ring glows emerald green, and tap the shutter. Every matching pixel fills in at once and your app unlocks immediately for 15 minutes.</p>
+    </section>
 
-    <div class="faq">
+    <section class="card">
       <h2>What if I want to hunt a different color or painting?</h2>
-      <p>In <strong>Auto Match</strong> mode, MosaicLock automatically locks onto any color still needed by your painting. You can also switch to <strong>Target Tile</strong> mode to cycle specific pixels with <strong>Next Tile</strong>, or tap <strong>Swap Painting</strong> in the bottom-left corner of the camera scanner to pick another canvas.</p>
-    </div>
+      <p>In <strong>Auto Match</strong> mode, MosaicLock automatically locks onto any color still needed by your painting. You can also switch to <strong>Target Tile</strong> mode to cycle specific pixels with <strong>Next Tile</strong>, or tap <strong>Swap</strong> in the bottom-left corner of the camera scanner to pick another canvas.</p>
+    </section>
 
-    <div class="faq">
+    <section class="card">
       <h2>How do I restore my Pro subscription or cancel?</h2>
-      <p>Open <strong>MosaicLock → Info (ⓘ) → Screen Time &amp; Settings → Restore Purchases</strong> to restore an active subscription or Lifetime unlock. To manage or cancel an Apple subscription, open iOS <strong>Settings → [Your Name] → Subscriptions</strong>.</p>
-    </div>
+      <p>Open <strong>MosaicLock → Artwork &amp; Tools (top-right button) → Screen Time &amp; Settings → Restore Purchases</strong> to restore an active subscription or Lifetime unlock. To manage or cancel an Apple subscription, open iOS <strong>Settings → [Your Name] → Subscriptions</strong>.</p>
+    </section>
 
-    <div class="faq">
-      <h2>Need more help?</h2>
-      <p>Submit a question or bug report anytime on our <a href="https://github.com/juejue-byte/mosaiclock-site/issues/new">MosaicLock Support Portal</a>, or review our <a href="privacy.html">Privacy Policy</a> and <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>.</p>
-    </div>
+    <section class="card">
+      <h2>Contact Support</h2>
+      <p>Send a message below and we'll follow up at the email you provide. No account required.</p>
+      <form id="support-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="22474bc3-3b7b-4eb6-ac8c-f58f72166434" />
+        <input type="hidden" name="from_name" value="MosaicLock Support" />
+        <input type="hidden" name="app" value="MosaicLock (iOS)" />
+        <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+
+        <label for="email">Your Email (so we can reply)</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com" />
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option value="Screen Time / App Shields">Screen Time / App Shields</option>
+          <option value="Color Scanner &amp; Camera Matching">Color Scanner &amp; Camera Matching</option>
+          <option value="Subscriptions &amp; Restore Purchases">Subscriptions &amp; Restore Purchases</option>
+          <option value="Bug Report">Bug Report</option>
+          <option value="Feature Request / Other">Feature Request / Other</option>
+        </select>
+
+        <label for="subject-input">Subject</label>
+        <input id="subject-input" type="text" required placeholder="Brief summary of your question or issue" />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required placeholder="Please include your iPhone model and iOS version if reporting a bug."></textarea>
+
+        <button id="submit-btn" type="submit">Send Support Request</button>
+        <p id="form-status" class="status" role="status" aria-live="polite"></p>
+        <p class="note">Prefer public issue tracking? Open a ticket on the <a href="https://github.com/juejue-byte/mosaiclock-site/issues/new">MosaicLock Support Portal</a>.</p>
+      </form>
+    </section>
+
+    <p style="margin-top:24px;"><a href="index.html">← Back to MosaicLock</a> · <a href="privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a></p>
   </main>
+
+  <script>
+    (function () {
+      var form = document.getElementById("support-form");
+      var btn = document.getElementById("submit-btn");
+      var statusEl = document.getElementById("form-status");
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        btn.disabled = true;
+        btn.textContent = "Sending…";
+        statusEl.className = "status";
+        statusEl.textContent = "";
+
+        var topic = document.getElementById("topic").value;
+        var summary = document.getElementById("subject-input").value.trim();
+        var data = new FormData(form);
+        data.append("subject", "[MosaicLock] " + topic + ": " + summary);
+
+        try {
+          var res = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: data,
+            headers: { "Accept": "application/json" }
+          });
+          var json = await res.json();
+          if (res.ok && json.success) {
+            statusEl.textContent = "Thanks — your message has been sent. We'll reply to your email soon.";
+            statusEl.className = "status ok";
+            form.reset();
+          } else {
+            throw new Error(json.message || "Submission failed");
+          }
+        } catch (err) {
+          statusEl.textContent = "Couldn't send right now. Please try again or use the MosaicLock Support Portal link below.";
+          statusEl.className = "status err";
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "Send Support Request";
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
