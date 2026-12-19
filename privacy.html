@@ -23,10 +23,10 @@
     <h1>Privacy Policy</h1>
     <div class="meta">Effective Date: December 18, 2026 · Bundle ID: com.juejuebyte.mosaiclock</div>
 
-    <p>MosaicLock is designed from the ground up to keep your photos, Screen Time selections, and daily habits strictly on your iPhone.</p>
+    <p>MosaicLock is designed from the ground up to keep your photos, Screen Time selections, and daily habits strictly on your iPhone. We operate no custom backend servers and never upload your photos or app-blocking lists.</p>
 
-    <h2>1. Zero Accounts &amp; Zero Cloud Photo Uploads</h2>
-    <p>MosaicLock does not require account creation or login. All mosaic tile photos, custom canvas images, and unlock history are stored exclusively on your device using Apple’s local SwiftData database and your app’s private App Group container. Photos never leave your iPhone.</p>
+    <h2>1. Zero Accounts, Zero Custom Servers &amp; Zero Cloud Photo Uploads</h2>
+    <p>MosaicLock does not require account creation or login, and operates zero developer-hosted servers (0-day server retention on our side). All mosaic tile photos, custom canvas images, and unlock history are stored exclusively on your device using Apple’s local SwiftData database and your app’s private App Group container. Photos never leave your iPhone.</p>
 
     <h2>2. Camera &amp; Photo Library Permissions</h2>
     <ul>
@@ -39,21 +39,21 @@
 
     <h2>4. In-App Purchases &amp; Analytics</h2>
     <p>Subscriptions and lifetime purchases are processed securely by Apple via StoreKit 2. We do not collect or store payment details. MosaicLock does not track you across apps or websites, shows no ads, and contains no advertising SDKs (<code>NSPrivacyTracking = false</code>).</p>
-    <p><strong>Superwall (subscription &amp; paywall service).</strong> MosaicLock uses <a href="https://superwall.com/privacy">Superwall, Inc.</a> as a service provider to show the upgrade screen and confirm Pro access. Superwall receives:</p>
+    <p><strong>Superwall (subscription &amp; paywall service).</strong> MosaicLock uses <a href="https://superwall.com/privacy">Superwall, Inc.</a> as a service provider to show the upgrade screen and confirm Pro access. Superwall receives only non-linked data:</p>
     <ul>
-      <li><strong>Identifiers:</strong> a random anonymous app user ID and Apple’s per-vendor device identifier (IDFV). No name, email, phone number, or advertising ID (IDFA).</li>
-      <li><strong>Purchase history:</strong> subscription status and App Store transaction events (sent by Apple and the app).</li>
-      <li><strong>Product interaction:</strong> paywall views and taps, the starter painting you picked, the distraction category you chose in onboarding, tiles completed, streak days, and session count.</li>
-      <li><strong>Device information:</strong> device model, iOS and app version, language, region, currency, time zone, and an approximate region derived from the IP address.</li>
+      <li><strong>Device ID:</strong> a random anonymous device/install identifier and Apple’s per-vendor device identifier (IDFV). No name, email, phone number, account ID, or advertising ID (IDFA).</li>
+      <li><strong>Purchase History:</strong> subscription status and App Store transaction events (sent by Apple and the app).</li>
+      <li><strong>Product Interaction:</strong> paywall views and taps, the starter painting you picked, the distraction category you chose in onboarding, tiles completed, streak days, and session count.</li>
+      <li><strong>Device Metadata:</strong> device model, iOS and app version, language, region, currency, time zone, and an approximate region derived from the IP address during standard HTTPS requests.</li>
     </ul>
     <p>This data is not linked to your identity, is used only for app functionality (verifying Pro access, choosing which upgrade screen to show) and aggregate analytics, and is never sold or used for advertising. Your photos, camera frames, and the list of apps you block are never sent to Superwall or to us.</p>
 
-    <h2>5. Deleting Your Data</h2>
-    <p>You can permanently erase all local canvases, tile photos, and active shields at any time inside the app via <strong>Settings → Reset All Local Data</strong>, or by deleting the MosaicLock app from your iPhone. Reset All Local Data also discards the anonymous Superwall ID, so later events cannot be connected to earlier ones.</p>
-    <p>To ask us to delete the anonymous data Superwall already holds for your device, send a request through our <a href="support.html#contact">Support Page</a> before resetting. We will process deletion requests within 30 days.</p>
+    <h2>5. Data Retention &amp; Deleting Your Data</h2>
+    <p><strong>On-device retention:</strong> Local canvases, tile photos, and Screen Time shields stay on your iPhone only until you delete them. You can permanently erase all local data at any time inside the app via <strong>Settings → Reset All Local Data</strong>, or by deleting MosaicLock from your iPhone. <strong>Reset All Local Data</strong> also calls Superwall’s reset API to immediately discard the anonymous device/install ID, so later events cannot be connected to earlier ones.</p>
+    <p><strong>Superwall retention &amp; deletion:</strong> Because MosaicLock has no custom server, we retain no user data ourselves. Superwall retains anonymous paywall and purchase events according to <a href="https://superwall.com/privacy">Superwall’s Privacy Policy</a>. To request deletion of anonymous data Superwall holds for your device, submit a request through our <a href="support.html#contact">Support Page</a> before resetting; we will process deletion requests within 30 days.</p>
 
     <h2>6. Contact</h2>
-    <p>Questions about privacy? Visit our <a href="support.html">Support Page</a> or submit a support request via our <a href="https://github.com/juejue-byte/mosaiclock-site/issues/new">MosaicLock Support Portal</a>.</p>
+    <p>Questions about privacy or data deletion? Submit a request anytime via our <a href="support.html#contact">Support Page</a>.</p>
   </main>
 </body>
 </html>
